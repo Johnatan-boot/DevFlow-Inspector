@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  /* Matrix Theme - Professional & Smooth */
+  --color-matrix-green: #00FF41;
+  --color-matrix-green-glow: rgba(0, 255, 65, 0.15);
+  --color-matrix-dark: #080808;
+  --color-matrix-black: #030303;
+  --color-matrix-surface: #0a0a0a;
+  --color-matrix-accent: #121212;
+  
+  /* Ironman Theme - High-Tech & Sleek */
+  --color-iron-red: #ea1f26;
+  --color-iron-gold: #ffcc00;
+  --color-iron-blue: #00d4ff;
+  --color-iron-dark: #050505;
+  --color-iron-surface: #0a0a0a;
+  --color-iron-accent: #121212;
+}
+
+@layer base {
+  body {
+    @apply bg-[var(--color-matrix-black)] text-gray-400 font-sans antialiased;
+  }
+}
